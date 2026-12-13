@@ -1,0 +1,8 @@
+{
+  "last_updated":"2026-12-13",
+  "transfer_tax_percent":{"Baden-Württemberg":5,"Bayern":3.5,"Berlin":6,"Brandenburg":6.5,"Bremen":5.5,"Hamburg":5.5,"Hessen":6,"Mecklenburg-Vorpommern":6,"Niedersachsen":5,"Nordrhein-Westfalen":6.5,"Rheinland-Pfalz":5,"Saarland":6.5,"Sachsen":5.5,"Sachsen-Anhalt":5,"Schleswig-Holstein":6.5,"Thüringen":5},
+  "sources":{"state_comparison":"https://www.flatlyst.de/ratgeber/immobilie-kaufen/grunderwerbsteuer","federal_tax":"https://www.gesetze-im-internet.de/grestg_1983/","mabv":"https://www.gesetze-im-internet.de/gewo_34cdv/__3.html","fees":"https://www.gesetze-im-internet.de/gnotkg/"},
+  "fee_assumptions_percent":{"notary":1.5,"registry":0.5,"buyer_broker":0.0},
+  "mabv":{"initial_ownership":30,"initial_leasehold":20,"remaining_groups":[["Structural shell and carpentry",40],["Roof and gutters",8],["Heating, sanitary and electrical rough-in; glazed windows",19],["Internal plaster, screed and bathroom tiles",13],["Ready for occupancy against possession; facade",15],["Full completion",5]]},
+  "programmes":[["124","Owner-occupied purchase or construction","Check self-use, application timing and financing partner.","https://www.kfw.de/124"],["300","New homes for families","Check family, income, energy standard and ownership requirements.","https://www.kfw.de/300"],["308","Jung kauft Alt","Check family, existing building and renovation requirements.","https://www.kfw.de/308"]]
+}
